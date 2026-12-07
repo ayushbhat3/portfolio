@@ -1,266 +1,450 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ayush Bhat - QA Visionary 🚀</title>
-    <style>
-        /* Futuristic Theme Styles */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            background: #0f0e17; /* Dark background */
-            color: #a7a1ae; /* Light grey text */
-            line-height: 1.6;
-        }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayush Bhat | AI-Driven QA Module Lead | Test Automation &amp; Quality Engineering</title>
+<meta name="description" content="Ayush Bhat is a Module Lead – QA Consultant with 5 years of experience in AI-enabled quality engineering, Playwright and Selenium test automation, API and performance testing, and release quality.">
+<meta name="author" content="Ayush Bhat">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ayush Bhat | AI-Driven QA Module Lead">
+<meta property="og:description" content="AI-enabled quality engineering, Playwright and Selenium automation, API and performance testing.">
+<meta property="og:url" content="https://ayushbhat3.github.io/portfolio/">
+<meta name="theme-color" content="#0b1020">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ayush Bhat","jobTitle":"Module Lead – QA Consultant","worksFor":{"@type":"Organization","name":"Sequentum India Pvt Ltd"},"url":"https://ayushbhat3.github.io/portfolio/","sameAs":["https://www.linkedin.com/in/ayush-bhat-844232154"],"knowsAbout":["Quality Engineering","Test Automation","Playwright","Selenium","AI-Assisted Testing","API Testing","Performance Testing"]}
+</script>
+<style>
+:root{
+  --bg:#0b1020;--bg2:#10172e;--card:#141c38;--card2:#1a2346;--line:rgba(255,255,255,.09);
+  --text:#e8ecf8;--muted:#9aa6c6;--accent:#5eead4;--accent2:#a78bfa;--accent3:#60a5fa;
+  --grad:linear-gradient(135deg,#5eead4 0%,#60a5fa 50%,#a78bfa 100%);
+  --shadow:0 10px 40px rgba(0,0,0,.35);--radius:18px;
+}
+[data-theme="light"]{
+  --bg:#f6f8fd;--bg2:#eef2fb;--card:#ffffff;--card2:#f1f5fd;--line:rgba(15,23,60,.1);
+  --text:#101733;--muted:#56628a;--accent:#0f9f8e;--accent2:#6d4fe0;--accent3:#2563eb;
+  --grad:linear-gradient(135deg,#0f9f8e 0%,#2563eb 50%,#6d4fe0 100%);
+  --shadow:0 10px 30px rgba(20,30,80,.1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:0 auto}
+section{padding:92px 0;position:relative}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.2;margin-bottom:14px;letter-spacing:-.02em}
+.lead{color:var(--muted);max-width:720px;margin-bottom:44px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
-        .container {
-            width: 80%;
-            margin: auto;
-            overflow: hidden;
-        }
+/* background glow */
+.glow{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.glow i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.28}
+.glow i:nth-child(1){width:520px;height:520px;background:#5eead4;top:-160px;left:-120px}
+.glow i:nth-child(2){width:560px;height:560px;background:#a78bfa;top:30%;right:-200px}
+.glow i:nth-child(3){width:460px;height:460px;background:#60a5fa;bottom:-160px;left:20%}
+[data-theme="light"] .glow i{opacity:.16}
 
-        header {
-            background: linear-gradient(to right, #301e67, #160f30); /* Gradient header */
-            color: #fff;
-            padding-top: 20px;
-            min-height: 70px;
-            border-bottom: 3px solid #6fffe9; /* Accent color */
-            text-align: center;
-        }
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:1.1rem}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:6px;align-items:center}
+.links a{padding:8px 12px;border-radius:10px;font-size:.92rem;color:var(--muted);transition:.2s}
+.links a:hover,.links a.active{color:var(--text);background:var(--card)}
+.tbtn{border:1px solid var(--line);background:var(--card);color:var(--text);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1rem}
+.burger{display:none}
+@media(max-width:860px){
+  .links{position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg2);padding:12px 4%;border-bottom:1px solid var(--line);display:none}
+  .links.open{display:flex}
+  .burger{display:inline-block}
+}
 
-        header h1 {
-            font-size: 2.5em;
-            margin-bottom: 5px;
-        }
+/* hero */
+.hero{padding-top:150px;min-height:100vh;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:50px;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);padding:7px 14px;border-radius:99px;font-size:.84rem;color:var(--muted);margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+h1{font-size:clamp(2.4rem,6vw,4.1rem);line-height:1.06;letter-spacing:-.035em;margin-bottom:18px}
+.role{font-size:clamp(1.05rem,2vw,1.35rem);color:var(--muted);margin-bottom:12px;min-height:1.9em}
+.role b{color:var(--text)}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--accent);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.sub{color:var(--muted);max-width:560px;margin-bottom:30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:600;font-size:.96rem;transition:.2s;border:1px solid var(--line);cursor:pointer}
+.btn.primary{background:var(--grad);color:#07101f;border:none;box-shadow:0 8px 26px rgba(96,165,250,.35)}
+.btn.primary:hover{transform:translateY(-2px)}
+.btn.ghost{background:var(--card);color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent);transform:translateY(-2px)}
 
-        nav {
-            background: #1c1825;
-            color: #fff;
-            padding: 10px;
-        }
+/* hero card: AI QA pipeline */
+.term{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.term-bar{display:flex;gap:7px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--card2)}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}
+.term-bar i:nth-child(2){background:#febc2e}.term-bar i:nth-child(3){background:#28c840}
+.term-bar span{margin-left:10px;font-size:.78rem;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.term-body{padding:20px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.84rem;line-height:1.9}
+.term-body .c{color:var(--muted)}.term-body .k{color:var(--accent2)}.term-body .g{color:var(--accent)}.term-body .b{color:var(--accent3)}
+.step{opacity:0;transform:translateY(6px);animation:in .5s forwards}
+@keyframes in{to{opacity:1;transform:none}}
 
-        nav ul {
-            margin: 0;
-            padding: 0;
-            text-align: center;
-        }
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center}
+.stat b{display:block;font-size:2.3rem;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:.9rem}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 
-        nav li {
-            display: inline;
-            padding: 0 20px;
-        }
+/* about */
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
+.about-grid p{color:var(--muted);margin-bottom:16px}
+.about-grid p strong{color:var(--text)}
+.focus{display:grid;gap:14px}
+.focus div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.focus em{font-style:normal;font-size:1.4rem}
+.focus h4{font-size:1rem;margin-bottom:2px}.focus small{color:var(--muted)}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
 
-        nav a {
-            color: #6fffe9;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
+/* AI workflow */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;position:relative}
+.node{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;position:relative;transition:.25s}
+.node:hover{transform:translateY(-5px);border-color:var(--accent)}
+.node .n{width:34px;height:34px;border-radius:10px;background:var(--grad);color:#07101f;font-weight:800;display:grid;place-items:center;margin-bottom:14px}
+.node h4{margin-bottom:6px;font-size:1.02rem}
+.node p{color:var(--muted);font-size:.88rem}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-size:.86rem;color:var(--muted)}
+.chip.hot{color:var(--text);border-color:color-mix(in srgb,var(--accent) 55%,transparent)}
+@media(max-width:980px){.flow{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.flow{grid-template-columns:1fr}}
 
-        nav a:hover {
-            color: #fff;
-        }
+/* timeline */
+.tl{position:relative;padding-left:30px;border-left:2px solid var(--line);display:grid;gap:34px}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-39px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 5px var(--bg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:.9rem;margin:6px 0 16px}
+.card h3{font-size:1.25rem}
+.card h5{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:18px 0 8px}
+.card ul{list-style:none;display:grid;gap:7px}
+.card li{padding-left:20px;position:relative;color:var(--muted);font-size:.96rem}
+.card li::before{content:"▹";position:absolute;left:0;color:var(--accent)}
+.card li b{color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tag{font-size:.78rem;padding:5px 11px;border-radius:8px;background:var(--card2);border:1px solid var(--line);color:var(--muted)}
 
-        section {
-            padding: 20px;
-        }
+/* skills */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.f{border:1px solid var(--line);background:var(--card);color:var(--muted);padding:8px 16px;border-radius:99px;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit}
+.f.on,.f:hover{color:#07101f;background:var(--grad);border-color:transparent}
+.sk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.25s}
+.sk:hover{transform:translateY(-4px);border-color:var(--accent)}
+.sk h4{margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.sk .pill{display:inline-block;margin:0 6px 7px 0;padding:4px 11px;border-radius:8px;font-size:.82rem;background:var(--card2);border:1px solid var(--line);color:var(--muted)}
+.sk .pill.strong{color:var(--text);border-color:color-mix(in srgb,var(--accent) 50%,transparent)}
+.sk.hide{display:none}
 
-        section h2 {
-            color: #6fffe9;
-            font-size: 2em;
-            margin-bottom: 15px;
-            border-bottom: 2px solid #6fffe9;
-            padding-bottom: 5px;
-        }
+/* awards + edu */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.award{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:14px}
+.award em{font-style:normal;font-size:1.9rem}
+.award small{color:var(--muted)}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
 
-        .profile {
-            background: #161a2b;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        }
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.proj .card{transition:.25s}.proj .card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.proj .card p{color:var(--muted);font-size:.94rem;margin-top:8px}
 
-        .experience-entry, .education-entry {
-            background: #161a2b;
-            padding: 15px;
-            border-bottom: 1px solid #2c2d3d;
-            border-radius: 8px;
-            margin-bottom: 10px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
+/* contact */
+.contact{text-align:center}
+.contact .card{max-width:760px;margin:0 auto;padding:46px 28px;background:linear-gradient(160deg,var(--card),var(--card2))}
+.contact h2{margin-bottom:10px}
+.contact p{color:var(--muted);margin-bottom:26px}
+.contact .cta{justify-content:center}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;text-align:center}
 
-        footer {
-            background: linear-gradient(to right, #301e67, #160f30);
-            color: #fff;
-            text-align: center;
-            padding: 10px;
-            margin-top: 20px;
-            border-top: 3px solid #6fffe9;
-        }
-
-        .skills-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
-        .skill-item {
-            background-color: #2c2d3d;
-            padding: 5px 10px;
-            border-radius: 5px;
-            color: #6fffe9;
-            font-size: 0.9em;
-        }
-
-        /* Background Images (Subtle Patterns) */
-        body {
-            /* Replace with your image URLs or use other patterns */
-            background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre-v2.png");
-        }
-
-        /* Emoticons */
-        .emoji {
-            font-size: 1.2em;
-        }
-    </style>
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv,.step{opacity:1;transform:none}}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media print{nav,.glow,.cta,.tbtn{display:none}.rv,.step{opacity:1;transform:none}body{background:#fff;color:#000}}
+</style>
 </head>
 <body>
+<div class="glow" aria-hidden="true"><i></i><i></i><i></i></div>
 
-    <header>
-        <div class="container">
-            <h1>Ayush Bhat <span class="emoji">🚀</span></h1>
-            <p>Module Lead QA Consultant</p>
+<nav>
+  <div class="wrap nav-in">
+    <a href="#top" class="logo">Ayush<span>.Bhat</span></a>
+    <div class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#ai">AI in QA</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="tbtn" id="theme" aria-label="Toggle light and dark theme">🌙</button>
+      <button class="tbtn burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="badge"><span class="dot"></span> Module Lead · Sequentum India</div>
+        <h1>Hi, I'm <span class="grad">Ayush Bhat</span></h1>
+        <div class="role">I build <b id="typed"></b><span class="caret"></span></div>
+        <p class="sub">Module Lead – QA Consultant with 5 years of experience in quality engineering for web and desktop products. I combine AI-assisted testing, Playwright and Selenium automation, and API and performance validation to ship reliable releases faster.</p>
+        <div class="cta">
+          <a class="btn primary" href="#experience">View my work →</a>
+          <a class="btn ghost" href="Ayush_Bhat_QA_Consultant_CV.pdf" download>⬇ Download CV</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/ayush-bhat-844232154" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
-    </header>
-
-    <nav>
-        <div class="container">
-            <ul>
-                <li><a href="#profile">Profile <span class="emoji">👤</span></a></li>
-                <li><a href="#experience">Experience <span class="emoji">💼</span></a></li>
-                <li><a href="#education">Education <span class="emoji">🎓</span></a></li>
-                <li><a href="#skills">Skills <span class="emoji">🛠️</span></a></li>
-                <li><a href="#projects">Projects <span class="emoji">💡</span></a></li>
-                <li><a href="#contact">Contact <span class="emoji">📧</span></a></li>
-            </ul>
+      </div>
+      <div class="term" aria-label="Example AI-assisted QA workflow">
+        <div class="term-bar"><i></i><i></i><i></i><span>ai-qa-workflow.sh</span></div>
+        <div class="term-body" id="term">
+          <div class="step" style="animation-delay:.3s"><span class="c"># requirement → verified release</span></div>
+          <div class="step" style="animation-delay:.9s"><span class="g">▸</span> <span class="k">claude</span> draft <span class="b">--test-cases --scenarios</span></div>
+          <div class="step" style="animation-delay:1.5s"><span class="g">▸</span> review &amp; refine <span class="c">(human-in-the-loop)</span></div>
+          <div class="step" style="animation-delay:2.1s"><span class="g">▸</span> <span class="k">playwright</span> test <span class="b">--typescript</span></div>
+          <div class="step" style="animation-delay:2.7s"><span class="g">▸</span> <span class="k">jenkins</span> run <span class="b">build-validation</span></div>
+          <div class="step" style="animation-delay:3.3s"><span class="g">✔</span> test cycle time <span class="g">↓ 60%</span></div>
         </div>
-    </nav>
+      </div>
+    </div>
+    <div class="stats rv">
+      <div class="stat"><b data-count="5" data-suffix="+">0</b><span>Years in QA</span></div>
+      <div class="stat"><b data-count="60" data-suffix="%">0</b><span>Test cycle time reduced</span></div>
+      <div class="stat"><b data-count="2">0</b><span>Products owned (web + desktop)</span></div>
+      <div class="stat"><b data-count="2">0</b><span>Company awards</span></div>
+    </div>
+  </div>
+</header>
 
-    <section id="profile">
-        <div class="container">
-            <h2>Profile <span class="emoji">👤</span></h2>
-            <div class="profile">
-                               <p>
-                    Accomplished Module Lead QA Consultant with over 4+ years of experience driving quality assurance initiatives and enhancing product reliability. Expertise encompasses understanding of testing stages, types, and techniques, complemented by exceptional communication and collaboration skills. Proven ability to develop and execute robust quality strategies for new product development, ensuring thorough testing processes and effective bug tracking. Recognized for contributions to team success and awarded the Spotlight Award in 2023, demonstrating a commitment to excellence in quality assurance practices.
-                </p>
-                <p><a href="https://www.linkedin.com/in/ayush-bhat-844232154/" target="_blank">LinkedIn Profile <span class="emoji">🔗</span></a></p>
-            </div>
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow">About</span>
+    <h2>Quality engineering, <span class="grad">accelerated by AI</span></h2>
+    <div class="about-grid rv">
+      <div>
+        <p>I'm a <strong>Module Lead – QA Consultant at Sequentum</strong>, where I own quality for <strong>Agent Control Center</strong> (web) and <strong>Sequentum Enterprise</strong> (desktop), in-house products for scheduled, large-scale web data extraction from dynamic websites.</p>
+        <p>I use <strong>Claude</strong> as my primary AI assistant, along with ChatGPT and Gemini, to draft test cases and scenarios, validate coverage and test AI-enabled features. I back that with <strong>Playwright (TypeScript)</strong> and <strong>Selenium (Core Java)</strong> automation, REST API and SQL validation, JMeter performance testing and Jenkins CI/CD.</p>
+        <p>I lead QA for my module, coordinate with developers, product owners and stakeholders in Agile Scrum, and mentor new QA team members. I also hold an MBA in Information Technology, which shapes how I connect quality work to product and business goals.</p>
+      </div>
+      <div class="focus">
+        <div><em>🤖</em><span><h4>AI-enabled testing</h4><small>Claude, ChatGPT, Gemini, prompt engineering, AI agents</small></span></div>
+        <div><em>⚙️</em><span><h4>Test automation</h4><small>Playwright (TypeScript), Selenium (Core Java), Page Object Model</small></span></div>
+        <div><em>🔌</em><span><h4>API, data and performance</h4><small>Postman, REST, SQL Server, JMeter</small></span></div>
+        <div><em>🚀</em><span><h4>Release quality</h4><small>Jenkins CI/CD, release notes, UAT, production support</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <span class="eyebrow">AI in QA</span>
+    <h2>How I use <span class="grad">AI across the testing lifecycle</span></h2>
+    <p class="lead">AI speeds up the repetitive parts of testing. Human judgement still decides what ships. This is the workflow I follow.</p>
+    <div class="flow rv">
+      <div class="node"><div class="n">1</div><h4>Understand</h4><p>Break down requirements, specs and user stories to find testable behaviour and risks.</p></div>
+      <div class="node"><div class="n">2</div><h4>Generate</h4><p>Use Claude to draft test cases and scenarios, shortening test preparation cycles.</p></div>
+      <div class="node"><div class="n">3</div><h4>Review</h4><p>Validate and refine every AI-drafted case so coverage and accuracy stay high.</p></div>
+      <div class="node"><div class="n">4</div><h4>Automate</h4><p>Turn stable flows into Playwright and Selenium suites with AI-assisted debugging.</p></div>
+      <div class="node"><div class="n">5</div><h4>Release</h4><p>Run through Jenkins, validate builds and support UAT and production releases.</p></div>
+    </div>
+    <div class="tools rv">
+      <span class="chip hot">Claude</span><span class="chip hot">ChatGPT</span><span class="chip hot">Gemini</span><span class="chip">Testers.ai</span>
+      <span class="chip hot">Prompt Engineering</span><span class="chip hot">AI Agents</span><span class="chip">Generative AI</span><span class="chip">AI Test Data Generation</span><span class="chip">AI-Assisted Debugging</span><span class="chip hot">AI Testing</span>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <span class="eyebrow">Experience</span>
+    <h2>Where I've <span class="grad">made an impact</span></h2>
+    <p class="lead">Five years owning quality for production data-extraction products.</p>
+    <div class="tl">
+      <div class="tl-item rv">
+        <div class="card">
+          <h3>Module Lead – QA Consultant</h3>
+          <div class="meta"><span>🏢 Sequentum India Pvt Ltd</span><span>📍 Gurugram, India</span><span>📅 Dec 2021 – Present</span></div>
+          <p style="color:var(--muted)">Quality owner for Agent Control Center (web) and Sequentum Enterprise (desktop), for scheduled, large-scale web data extraction from dynamic websites.</p>
+          <h5>AI-enabled quality engineering</h5>
+          <ul>
+            <li>Use <b>Claude</b> as the primary AI assistant, with <b>ChatGPT and Gemini</b>, to draft test cases and scenarios, shortening test preparation cycles and reducing manual effort.</li>
+            <li>Apply <b>prompt engineering</b> and <b>AI agents</b> for AI-assisted automation, debugging and test data generation.</li>
+            <li>Perform <b>AI testing</b> on web and desktop products.</li>
+          </ul>
+          <h5>Test automation and CI/CD</h5>
+          <ul>
+            <li>Build and maintain <b>Playwright (TypeScript)</b> scripts for UI and regression testing; automation optimisation <b>cut overall test cycle time by 60%</b>.</li>
+            <li>Develop <b>Selenium WebDriver (Core Java)</b> automation using the Page Object Model.</li>
+            <li>Run automated suites through <b>Jenkins</b> CI/CD pipelines to validate builds and deployments.</li>
+          </ul>
+          <h5>Test ownership and release quality</h5>
+          <ul>
+            <li>Design and execute test plans, scenarios and cases; own the defect lifecycle, root cause analysis, retesting and regression.</li>
+            <li>Validate backend stability through API testing (Postman) and basic performance testing (JMeter).</li>
+            <li>Verify web scraping and data extraction accuracy on dynamic websites.</li>
+            <li>Prepare release notes and user manuals; support UAT, production releases and customers.</li>
+          </ul>
+          <h5>Leadership and collaboration</h5>
+          <ul>
+            <li>Lead QA for the module, run Scrum activities such as grooming and retrospectives, and mentor new QA team members.</li>
+            <li>Partner with developers, product owners and stakeholders; maintain test reports, RTM and QA metrics.</li>
+          </ul>
+          <div class="tags"><span class="tag">Playwright</span><span class="tag">Selenium</span><span class="tag">Claude</span><span class="tag">Jenkins</span><span class="tag">Postman</span><span class="tag">JMeter</span><span class="tag">SQL Server</span><span class="tag">Jira</span><span class="tag">TestLink</span></div>
         </div>
-    </section>
-
-    <section id="experience">
-        <div class="container">
-            <h2>Experience <span class="emoji">💼</span></h2>
-            <div class="experience-entry">
-                <h3>Module Lead QA Consultant, Sequentum India Pvt Ltd</h3>
-                <p>Dec 2021 - Present | Gurgaon</p>
-<p><strong>Project –</strong> Agent Control Center / Sequentum Enterprise.<br>
-<strong>Client –</strong> In-house Products of Sequentum (Web-based and Desktop).</p>
-
-<p><strong>Description:</strong><br>
-Agent Control Center and Sequentum Enterprise is the leading enterprise web data extraction solution on the market. It provides support for large-scale and reliable web data extraction operations. Web data extraction is the process of extracting data from websites and storing that data in a structured, easy-to-use format. The value of a web data extraction tool like Sequentum Enterprise is that users can easily specify and collect large amounts of source data that may be very dynamic (data that changes frequently). Usually, data available on the Internet has little or no structure and can only be viewed with a web browser. Elements such as text, images, video, and sound are built into a web page so that they are presentable in a browser. Manually capturing and separating this data can be tedious and time-consuming.</p>
-
-<p>With Sequentum Enterprise, this process can be automated to capture website data in a fraction of the time it would take using other methods. Users can configure web data extraction scripts to run on multiple websites and schedule each agent to run automatically. It's easy to configure scripts to run as frequently as desired (hourly, daily, weekly, monthly) to ensure the latest data is always captured.</p>
-
-<p><strong>Roles and Responsibilities:</strong></p>
-
-<ul>
-  <li>Manual Testing, API Testing, Performance Testing, Automation Testing using Selenium.</li>
-  <li>Responsible for testing, reporting bugs, documentation, analysis, project estimation and coordination.</li>
-  <li>Resource allocation and management.</li>
-  <li>Test planning, documentation, build management, release management, bug life cycle.</li>
-  <li>Preparation of release notes and user manuals.</li>
-  <li>Supporting customers and end-users.</li>
-  <li>Documentation of all testing issues, test cases, actions taken, and resolutions.</li>
-  <li>Coordination with developers to discuss bugs, root cause analysis, replication, and solutions.</li>
-  <li>Leading the Scrum team, grooming meetings, retrospective meetings, and requirement discussions.</li>
-  <li>Overseeing release flow, sprint progress, and successful delivery.</li>
-  <li>Result-oriented, committed, and hardworking professional with a passion for learning new technologies and taking on challenging tasks.</li>
-  
-<p>Honoured to receive the Spotlight Award 2023. <span class="emoji">🏆</span></li>
-</ul>
-            </div>
-            <div class="experience-entry">
-                <h3>Intern, Takenmind Technologies</h3>
-                <p>Jun 2020 - Jul 2020</p>
-                <p>Data Analytics and Visualization (Recognized by United Nations SDG#26437).</p>
-            </div>
+      </div>
+      <div class="tl-item rv">
+        <div class="card">
+          <h3>Intern – Data Analytics and Visualization</h3>
+          <div class="meta"><span>🏢 Takenmind Technologies</span><span>📅 Jun – Jul 2020</span></div>
+          <p style="color:var(--muted)">Data analytics and visualization internship, recognised by a United Nations SDG initiative.</p>
         </div>
-    </section>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <section id="education">
-        <div class="container">
-            <h2>Education <span class="emoji">🎓</span></h2>
-            <div class="education-entry">
-                <h3>Master of Business Administration - Information Technology</h3>
-                <p>2022 - 2024 | Swami Vivekanand Subharti University, Meerut</p>
-                <p>Marketing Management</p>
-            </div>
-            <div class="education-entry">
-                <h3>Bachelor of Engineering - Information Technology</h3>
-                <p>2017 - 2021 | Model Institute of Engineering & Technology, Jammu</p>
-            </div>
-        </div>
-    </section>
+<section id="skills">
+  <div class="wrap">
+    <span class="eyebrow">Skills</span>
+    <h2>Tools and <span class="grad">technologies</span></h2>
+    <p class="lead">Filter by area. Highlighted skills are the ones I use most.</p>
+    <div class="filters" id="filters" role="tablist">
+      <button class="f on" data-f="all">All</button>
+      <button class="f" data-f="ai">AI</button>
+      <button class="f" data-f="auto">Automation</button>
+      <button class="f" data-f="api">API &amp; Performance</button>
+      <button class="f" data-f="dev">Code &amp; Data</button>
+      <button class="f" data-f="proc">Process &amp; Tools</button>
+    </div>
+    <div class="sk-grid rv">
+      <div class="sk" data-c="ai"><h4>🤖 AI in QA</h4>
+        <span class="pill strong">Claude</span><span class="pill strong">ChatGPT</span><span class="pill strong">Gemini</span><span class="pill">Testers.ai</span><span class="pill strong">AI Testing</span><span class="pill strong">Prompt Engineering</span><span class="pill">Generative AI</span><span class="pill">AI Agents</span><span class="pill">AI-Assisted Test Creation</span><span class="pill">AI-Assisted Debugging</span><span class="pill">AI Test Data Generation</span><span class="pill">Intelligent Test Automation</span></div>
+      <div class="sk" data-c="auto"><h4>⚙️ Test Automation</h4>
+        <span class="pill strong">Playwright (TypeScript)</span><span class="pill strong">Selenium WebDriver (Core Java)</span><span class="pill">PyTest</span><span class="pill">TestNG</span><span class="pill">Page Object Model</span><span class="pill">Data-Driven Frameworks</span><span class="pill">Keyword-Driven Frameworks</span><span class="pill">End-to-End Automation</span></div>
+      <div class="sk" data-c="api"><h4>🔌 API &amp; Performance</h4>
+        <span class="pill strong">Postman</span><span class="pill strong">REST APIs</span><span class="pill">JSON</span><span class="pill">REST Assured</span><span class="pill">PyTest + Requests</span><span class="pill strong">JMeter</span><span class="pill">Load &amp; Stress Testing</span><span class="pill">Backend Testing</span></div>
+      <div class="sk" data-c="proc"><h4>🚀 CI/CD &amp; DevOps</h4>
+        <span class="pill strong">Jenkins</span><span class="pill">CI/CD Pipelines</span><span class="pill">Build Validation</span><span class="pill">Continuous Testing</span><span class="pill">Docker (basic)</span><span class="pill">AWS (basic)</span></div>
+      <div class="sk" data-c="dev"><h4>💻 Code &amp; Data</h4>
+        <span class="pill strong">Python</span><span class="pill strong">TypeScript</span><span class="pill strong">Core Java</span><span class="pill strong">SQL</span><span class="pill">SQL Server (SSMS)</span><span class="pill">MySQL</span><span class="pill">Data Validation</span></div>
+      <div class="sk" data-c="proc"><h4>🧪 Testing</h4>
+        <span class="pill">Functional</span><span class="pill">Regression</span><span class="pill">Smoke</span><span class="pill">Sanity</span><span class="pill">Integration</span><span class="pill">System</span><span class="pill">Exploratory</span><span class="pill">UAT</span><span class="pill">Test Planning</span><span class="pill">Test Case Design</span><span class="pill">Defect Lifecycle</span><span class="pill">RTM</span></div>
+      <div class="sk" data-c="proc"><h4>🛠️ Tools &amp; Methods</h4>
+        <span class="pill strong">Jira</span><span class="pill strong">TestLink</span><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">Confluence</span><span class="pill">Agile Scrum</span><span class="pill">SDLC</span><span class="pill">STLC</span><span class="pill">Shift-Left</span><span class="pill">TDD / BDD (basic)</span></div>
+      <div class="sk" data-c="proc"><h4>🤝 Leadership</h4>
+        <span class="pill">Mentoring</span><span class="pill">Strategy Development</span><span class="pill">Stakeholder Communication</span><span class="pill">Critical Thinking</span><span class="pill">Problem Solving</span><span class="pill">Adaptability</span><span class="pill">Teamwork</span></div>
+    </div>
+  </div>
+</section>
 
-    <section id="skills">
-        <div class="container">
-            <h2>Technical and Soft Skills <span class="emoji">🛠️</span></h2>
-            <div class="skills-list">
-                <span class="skill-item">Core Java</span>
-                <span class="skill-item">SQL</span>
-                <span class="skill-item">Microsoft SSMS</span>
-                <span class="skill-item">Jira</span>
-                <span class="skill-item">Testlink</span>
-                <span class="skill-item">Postman</span>
-                <span class="skill-item">Git</span>
-                <span class="skill-item">Github</span>
-                <span class="skill-item">Windows</span>
-                <span class="skill-item">JMeter</span>
-                <span class="skill-item">Selenium</span>
-                <span class="skill-item">Good communication skills</span>
-                <span class="skill-item">Develop Strategies</span>
-                <span class="skill-item">Innovative</span>
-                <span class="skill-item">EmotionalIntelligence</span>
-                <span class="skill-item">Adaptability</span>
-                <span class="skill-item">Critical Thinking</span>
-                <span class="skill-item">Problem-Solving</span>
-                <span class="skill-item">Active team player</span>
-                <span class="skill-item">Creativity</span>
-            </div>
-        </div>
-    </section>
+<section id="recognition">
+  <div class="wrap">
+    <span class="eyebrow">Recognition &amp; Education</span>
+    <h2>Awards and <span class="grad">academic background</span></h2>
+    <div class="two rv" style="margin-top:34px">
+      <div>
+        <div class="award"><em>🏆</em><div><b>Star Performer Award 2026</b><br><small>Sequentum India Pvt Ltd · for outstanding performance</small></div></div>
+        <div class="award"><em>🌟</em><div><b>Spotlight Award 2023</b><br><small>Sequentum India Pvt Ltd · for exceptional contributions</small></div></div>
+      </div>
+      <div>
+        <div class="award"><em>🎓</em><div><b>MBA, Information Technology</b><br><small>Swami Vivekanand Subharti University, Meerut · 2024 · Specialisation: Marketing Management</small></div></div>
+        <div class="award"><em>🎓</em><div><b>B.E., Information Technology</b><br><small>Model Institute of Engineering and Technology, Jammu · 2021</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <section id="projects">
-        <div class="container">
-            <h2>Projects <span class="emoji">💡</span></h2>
-            <div class="experience-entry">
-                <h3>Image Super Resolution Using Autoencoders in Keras</h3>
-            </div>
-            <div class="experience-entry">
-                <h3>Alexa English To Dogri Translator</h3>
-            </div>
-        </div>
-    </section>
+<section id="projects">
+  <div class="wrap">
+    <span class="eyebrow">Projects</span>
+    <h2>Earlier <span class="grad">builds</span></h2>
+    <p class="lead">Academic and personal projects from before my QA career.</p>
+    <div class="proj rv">
+      <div class="card"><h3>🖼️ Image Super Resolution</h3><p>Autoencoder-based image super-resolution built with Keras.</p><div class="tags"><span class="tag">Python</span><span class="tag">Keras</span><span class="tag">Deep Learning</span></div></div>
+      <div class="card"><h3>🗣️ Alexa English to Dogri Translator</h3><p>An Alexa skill that translates English into Dogri.</p><div class="tags"><span class="tag">Alexa Skills</span><span class="tag">NLP</span></div></div>
+    </div>
+  </div>
+</section>
 
-    <footer id="contact">
-        <div class="container">
-            <p>Contact: <a href="mailto:ayushin99@gmail.com">ayushin99@gmail.com</a> | +91 8716890338</p>
-        </div>
-    </footer>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="card rv">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's talk <span class="grad">quality and AI</span></h2>
+      <p>Open to conversations on AI in testing, test automation and quality engineering.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:ayushin99@gmail.com">✉ ayushin99@gmail.com</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/ayush-bhat-844232154" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn ghost" href="Ayush_Bhat_QA_Consultant_CV.pdf" download>⬇ Download CV</a>
+      </div>
+    </div>
+  </div>
+</section>
 
+<footer><div class="wrap">© <span id="yr"></span> Ayush Bhat · Gurugram, India</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement,tb=document.getElementById('theme');
+  function setTheme(t){root.setAttribute('data-theme',t);tb.textContent=t==='dark'?'🌙':'☀️';}
+  var saved=null;try{saved=localStorage.getItem('theme');}catch(e){}
+  setTheme(saved||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
+  tb.addEventListener('click',function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('theme',t);}catch(e){}});
+
+  var links=document.getElementById('links'),bg=document.getElementById('burger');
+  bg.addEventListener('click',function(){var o=links.classList.toggle('open');bg.setAttribute('aria-expanded',o);});
+  links.addEventListener('click',function(){links.classList.remove('open');});
+
+  // typing effect
+  var phrases=['AI-enabled quality engineering','Playwright & Selenium automation','reliable, release-ready products','faster test cycles with AI'];
+  var el=document.getElementById('typed'),pi=0,ci=0,del=false;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){el.textContent=phrases[0];}else{(function tick(){
+    var p=phrases[pi];ci+=del?-1:1;el.textContent=p.slice(0,ci);
+    var d=del?35:70;
+    if(!del&&ci===p.length){del=true;d=1600;}
+    else if(del&&ci===0){del=false;pi=(pi+1)%phrases.length;d=350;}
+    setTimeout(tick,d);})();}
+
+  // reveal + counters
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');
+    e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target);}});},{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(n){io.observe(n);});
+  function count(n){var to=+n.dataset.count,s=n.dataset.suffix||'';if(reduce){n.textContent=to+s;return;}
+    var st=null;(function f(t){if(!st)st=t;var p=Math.min((t-st)/1200,1);n.textContent=Math.round(to*p)+s;if(p<1)requestAnimationFrame(f);})(performance.now());}
+
+  // skill filters
+  var fs=document.querySelectorAll('.f'),cards=document.querySelectorAll('.sk');
+  fs.forEach(function(b){b.addEventListener('click',function(){
+    fs.forEach(function(x){x.classList.remove('on');});b.classList.add('on');
+    cards.forEach(function(c){c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f);});});});
+
+  // active nav
+  var secs=document.querySelectorAll('section[id]'),as=document.querySelectorAll('.links a');
+  window.addEventListener('scroll',function(){var y=scrollY+120,cur='';
+    secs.forEach(function(s){if(s.offsetTop<=y)cur=s.id;});
+    as.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur);});},{passive:true});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
 </body>
 </html>
-
